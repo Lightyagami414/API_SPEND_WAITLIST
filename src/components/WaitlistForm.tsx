@@ -99,8 +99,8 @@ const WaitlistForm = () => {
         </div>
       </div>
       
-      {/* Hidden form for Netlify to detect */}
-      <form name="api-spend-waitlist" netlify netlify-honeypot="bot-field" hidden>
+      {/* Hidden form for Netlify to detect
+      <form name="api-spend-waitlist" data-netlify="true" netlify-honeypot="bot-field" hidden>
         <input type="text" name="name" />
         <input type="email" name="email" />
         <input type="text" name="role" />
@@ -109,7 +109,7 @@ const WaitlistForm = () => {
         <textarea name="challenge"></textarea>
         <input type="text" name="updates" />
         <input type="text" name="timestamp" />
-      </form>
+      </form> */}
       
       <form onSubmit={handleSubmit} className="space-y-6 max-w-2xl mx-auto p-8 bg-card border border-border rounded-lg shadow-md">
         {error && (

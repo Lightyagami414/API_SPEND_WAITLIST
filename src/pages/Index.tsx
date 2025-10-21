@@ -1,8 +1,10 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import About from "@/components/About";
 import WhyJoin from "@/components/WhyJoin";
 import WaitlistForm from "@/components/WaitlistForm";
 import Builder from "@/components/Builder";
+// import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 const Index = () => {
@@ -10,6 +12,7 @@ const Index = () => {
     <div className="min-h-screen">
       <Header />
       <Hero />
+      <About />
       <WhyJoin />
       
       <section id="waitlist" className="py-20 px-6 bg-gradient-subtle">
@@ -18,7 +21,8 @@ const Index = () => {
         </div>
       </section>
       
-      <Builder />
+      <Builder id="features" />
+      {/* <Contact /> */}
       <Footer />
     </div>
   );

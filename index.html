@@ -18,7 +18,21 @@
   </head>
 
   <body>
+
+    <form name="api-spend-waitlist" data-netlify="true" netlify-honeypot="bot-field" style="display: none;">
+    <input type="text" name="name" />
+    <input type="email" name="email" />
+    <input type="text" name="role" />
+    <input type="text" name="apis" />
+    <input type="text" name="budget" />
+    <textarea name="challenge"></textarea>
+    <input type="text" name="updates" />
+    <input type="text" name="timestamp" />
+  </form>
+  <!-- END hidden form -->
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+
+    
   </body>
 </html>

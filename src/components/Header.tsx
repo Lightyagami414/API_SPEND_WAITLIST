@@ -1,8 +1,15 @@
 import { Button } from "@/components/ui/button";
 
 const Header = () => {
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   const scrollToWaitlist = () => {
-    document.getElementById("waitlist")?.scrollIntoView({ behavior: "smooth" });
+    scrollToSection("waitlist");
   };
 
   return (
@@ -16,15 +23,24 @@ const Header = () => {
           
           {/* Navigation */}
           <nav className="hidden md:flex items-center gap-8 text-sm">
-            <a href="#about" className="text-muted-foreground hover:text-foreground transition-colors">
+            <button 
+              onClick={() => scrollToSection("about")}
+              className="text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
+            >
               About
-            </a>
-            <a href="#updates" className="text-muted-foreground hover:text-foreground transition-colors">
-              Updates
-            </a>
-            <a href="#contact" className="text-muted-foreground hover:text-foreground transition-colors">
-              Contact
-            </a>
+            </button>
+            <button 
+              onClick={scrollToWaitlist}
+              className="text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
+            >
+              Early Access
+            </button>
+            <button 
+              onClick={() => scrollToSection("contact")}
+              className="text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
+            >
+              Connect
+            </button>
           </nav>
           
           {/* CTA Button */}

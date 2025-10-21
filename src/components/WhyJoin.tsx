@@ -11,7 +11,7 @@ const reasons = [
     icon: Lightbulb,
     title: "Share Your Ideas",
     description:
-      "Your feedback drives our roadmap — tell us which APIs or cost insights you’d love to see.",
+      "Your feedback drives our roadmap tell us which APIs or cost insights you’d love to see.",
   },
   {
     icon: Mail,
